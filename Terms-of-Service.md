@@ -11,3 +11,4 @@
 ### 1) Your not allowed to analyze, decompile, disassemble Unrestricted Host or seek to obtain a source code of any products produced by Us in any other manner.
 ### 2) You not allowed to reverse engineer any of our product's features or it's code.
 ### 3) Your not **allowed distribute any ShareX Config** produced by Unrestricted Host, or any information to your license including but not limited to: Auth keys, Whitelist Keys, and your login information.
+### 4) We may cease access to Unrestricted Host and it's services at any time for any reason.
