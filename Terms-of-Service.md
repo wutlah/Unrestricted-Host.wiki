@@ -16,3 +16,6 @@
 ### 4) We may cease access to Unrestricted Host and it's services at any time for any reason.
 ## Termination
 ### We may terminate your access to and use of the Services, at our sole discretion, at any time and without notice to you. You can stop using our Services at any time. You may cancel your Lisence at any time by contacting `eve`. Upon any termination, discontinuation or cancellation of Services or your Account, all provisions of these Terms which by their nature should survive will survive, including, without limitation, ownership provisions, warranty disclaimers, limitations of liability, and dispute resolution provisions.
+## Privacy Policy
+### We only collect your Email and your Discord ID. 
+# **Failure to do so means that if the Server got deleted , you may not be able to get back your whitelist.**
