@@ -18,6 +18,7 @@
 15. `*.iplogger.xyz`
 16. `*.took-your-girlfriends-virginity.xyz`
 17. `*.sucks-cock.wtf`
+18. `*.is-fuckin.gay`
 ### Where * aka the subdomain can be replaced with anything you want.
 
 # How-To-Generate?
