@@ -8,3 +8,6 @@
 4. `<anything>@black-lives-doesnt-matter.xyz`
 5. `<anything>@iplogger.xyz`
 6. `<anything>@i-have-kids-in-basment.xyz`
+7. `<anything>@is-sus.xyz`
+8. `<anything>@have-bad.domains`
+9. `<anything>@is-fuckin.gay`
