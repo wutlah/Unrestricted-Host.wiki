@@ -1,8 +1,8 @@
 ## Important Notice! 
 ### This is our Domain List
 
-1. `www.unrestricted.host`
-2. `unrestricted.host`
+1. `*.unrestricted.host`
+2. `*.is-sus.xyz`
 3. `*.come-inside-anime-girls.xyz`
 4. `*.cummed-inside.xyz`
 5. `*.pornhub-kids.xyz`
@@ -16,9 +16,10 @@
 13. `*.evehost.design`
 14. `*.hates-people.xyz`
 15. `*.iplogger.xyz`
-16. `*.took-your-girlfriends-virginity.xyz`
+16. `bobux.xyz`
 17. `*.sucks-cock.wtf`
 18. `*.is-fuckin.gay`
+19. `*.have-bad.domains`
 ### Where * aka the subdomain can be replaced with anything you want.
 
 # How-To-Generate?
