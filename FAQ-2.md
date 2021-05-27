@@ -1,1 +1,1 @@
-## Email Services are suspended till further notice as we are at the final stage of releasing the Email Web Portal Located at [here](email.unrestricted.host/mail)!
+## Email Services are suspended till further notice as we are at the final stage of releasing the Email Web Portal Located at [here](https://email.unrestricted.host/mail)!
