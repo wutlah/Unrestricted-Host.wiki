@@ -20,6 +20,7 @@
 17. `*.sucks-cock.wtf`
 18. `*.is-fuckin.gay`
 19. `*.have-bad.domains`
+20. `*.executors.pw`
 ### Where * aka the subdomain can be replaced with anything you want.
 
 # How-To-Generate?
